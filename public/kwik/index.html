@@ -1,0 +1,215 @@
+<!DOCTYPE html><html lang="pt"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+      (() => {
+        const isMobile =
+          window.matchMedia("(max-width: 767px)").matches ||
+          /Android|iPhone|iPad|iPod|Mobile|IEMobile|Windows Phone|BlackBerry|Opera Mini/i.test(
+            navigator.userAgent
+          );
+        if (isMobile) return;
+
+        window.__kwikDesktopRedirecting = true;
+        const destination = "https://www.ebiografia.com/jesus_cristo/";
+        if (window.top !== window.self) {
+          window.top.location.replace(destination);
+        } else {
+          window.location.replace(destination);
+        }
+      })();
+    </script>
+    <script>
+if (!window.__kwikDesktopRedirecting) {
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}
+(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '1157994333598060');
+fbq('init', '1178132714836574');
+fbq('init', '1676204340243468');
+fbq('init', '1899881007690679');
+fbq('init', '1190873053413461');
+fbq('track', 'PageView');
+}
+</script>
+    <link rel="preconnect" href="https://connect.facebook.net">
+    <link rel="preconnect" href="https://www.facebook.com">
+    <link rel="modulepreload" href="/kwik/js/kwik-app-v2.js">
+    <link rel="stylesheet" href="/kwik/css/kwik-app-v2.css">
+    <script type="module" src="/kwik/js/kwik-app-v2.js"></script>
+    <meta name="theme-color" content="white" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="black" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark">
+    <title>KWIK — Kwanza Instantâneo</title>
+    <meta name="description" content="Valide códigos KWIK e transforme cada oferta em kwanza instantâneo na sua conta. Cadastre-se e comece agora.">
+    <meta property="og:title" content="KWIK — Kwanza Instantâneo">
+    <meta property="og:description" content="Valide códigos KWIK e transforme cada oferta em kwanza instantâneo na sua conta.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/kwik/images/icon-light-32x32.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="/kwik/images/icon-dark-32x32.png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="/kwik/images/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/kwik/images/apple-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+    <link rel="dns-prefetch" href="https://sellerpayon.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;900&amp;family=Playfair+Display:wght@700;900&amp;display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;900&amp;family=Playfair+Display:wght@700;900&amp;display=swap"></noscript>
+    <style>
+      .kwik-boot{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#fff}
+      .kwik-boot span{width:2.25rem;height:2.25rem;border-radius:9999px;border:3px solid #f59e0b33;border-top-color:#f59e0b;animation:kwikspin .8s linear infinite}
+      @keyframes kwikspin{to{transform:rotate(360deg)}}
+    </style>
+</head>
+<body><noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1157994333598060&ev=PageView&noscript=1"/>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1178132714836574&ev=PageView&noscript=1"/>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1676204340243468&ev=PageView&noscript=1"/>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1899881007690679&ev=PageView&noscript=1"/>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1190873053413461&ev=PageView&noscript=1"/>
+</noscript>
+    <div id="app"><div class="kwik-boot" role="status" aria-label="A carregar"><span></span></div></div>
+    <script>
+      (() => {
+        const popupAudio = new Audio("/kwik/music.mp3");
+        popupAudio.preload = "auto";
+        popupAudio.volume = 0.55;
+
+        let popupWasOpen = false;
+
+        const playForPopup = () => {
+          popupAudio.pause();
+          popupAudio.currentTime = 0;
+          popupAudio.play().catch(() => {});
+        };
+
+        const stopAfterPopup = () => {
+          popupAudio.pause();
+          popupAudio.currentTime = 0;
+        };
+
+        const syncPopupAudio = () => {
+          const popupOpen = Boolean(document.querySelector(".modal-overlay"));
+          if (popupOpen && !popupWasOpen) {
+            playForPopup();
+          } else if (!popupOpen && popupWasOpen) {
+            stopAfterPopup();
+          }
+          popupWasOpen = popupOpen;
+        };
+
+        document.addEventListener("DOMContentLoaded", () => {
+          const observer = new MutationObserver(syncPopupAudio);
+          observer.observe(document.getElementById("app"), {
+            childList: true,
+            subtree: true,
+            attributes: true,
+            attributeFilter: ["style", "class"]
+          });
+          syncPopupAudio();
+
+          document.addEventListener("pointerdown", () => {
+            if (document.querySelector(".modal-overlay") && popupAudio.paused) {
+              playForPopup();
+            }
+          });
+        });
+      })();
+    </script>
+    <script>
+      (() => {
+        const playerId = "vid-6b2cc9a83e91f097137b7599";
+        const playerTag = "vturb-smartplayer";
+        const scriptId = "kwik-vturb-player-script";
+        const scriptUrl =
+          "https://scripts.converteai.net/19a09bec-8f04-440e-802e-4decbd00a0fa/players/6b2cc9a83e91f097137b7599/v4/player.js";
+        const app = document.getElementById("app");
+        let playerScriptPromise = null;
+
+        const loadPlayerScript = () => {
+          if (!window.customElements) {
+            return Promise.reject(new Error("Custom Elements are unavailable."));
+          }
+          if (window.customElements.get(playerTag)) {
+            return Promise.resolve();
+          }
+          if (playerScriptPromise) {
+            return playerScriptPromise;
+          }
+
+          const script = document.createElement("script");
+          script.id = scriptId;
+          script.src = scriptUrl;
+          script.async = true;
+
+          playerScriptPromise = new Promise((resolve, reject) => {
+            const timeout = window.setTimeout(() => {
+              reject(new Error("Timed out waiting for the VTurb player element."));
+            }, 15000);
+
+            script.addEventListener("load", () => {
+              window.customElements.whenDefined(playerTag).then(() => {
+                window.clearTimeout(timeout);
+                resolve();
+              });
+            }, { once: true });
+
+            script.addEventListener("error", () => {
+              window.clearTimeout(timeout);
+              reject(new Error("The VTurb player script could not be loaded."));
+            }, { once: true });
+
+            document.head.appendChild(script);
+          }).catch(error => {
+            document.getElementById(scriptId)?.remove();
+            playerScriptPromise = null;
+            throw error;
+          });
+
+          return playerScriptPromise;
+        };
+
+        const initializePlayer = () => {
+          const player = app?.querySelector(`${playerTag}#${playerId}`);
+          if (!player || player.hasAttribute("data-player-load-error")) {
+            return;
+          }
+
+          loadPlayerScript().catch(error => {
+            console.error("[VTurb] Player initialization failed:", error);
+            player.setAttribute("data-player-load-error", "true");
+            const frame = player.closest(".vsl-demo__player");
+            if (!frame || frame.querySelector(".vsl-player-load-error")) {
+              return;
+            }
+
+            const message = document.createElement("p");
+            message.className = "vsl-player-load-error";
+            message.setAttribute("role", "alert");
+            message.textContent =
+              "Não foi possível carregar o vídeo. Verifique a ligação e tente novamente.";
+            frame.appendChild(message);
+          });
+        };
+
+        if (app) {
+          const observer = new MutationObserver(initializePlayer);
+          observer.observe(app, { childList: true, subtree: true });
+          initializePlayer();
+        }
+      })();
+    </script>
+</body></html>
